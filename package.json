@@ -14,5 +14,8 @@
   "type": "commonjs",
   "devDependencies": {
     "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "mysql2": "^3.22.5"
   }
 }
